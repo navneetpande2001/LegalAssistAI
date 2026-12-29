@@ -1,0 +1,6 @@
+{
+  "name": "LegalAssist AI",
+  "description": "Verified legal research workspace for Indian lawyers and law students with private case isolation, scan-aware OCR, hybrid evidence retrieval, and clickable citation verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
